@@ -137,7 +137,7 @@ if (bootstrap_p_value > 1 - alpha) {
 
     
             let interpretation_boot = bootstrap_p_value > alpha ? 
-                "Las medias no son significativamente diferentes con Bootstrap" : "Las medias son significativamente diferentes con Bootstrap";
+                "Las proporciones no son significativamente diferentes con Bootstrap" : "Las proporciones son significativamente diferentes con Bootstrap";
     
                 document.getElementById("result").innerHTML = "<p><strong>Test de proporciones</strong> - Valor Z: " + z.toFixed(2) + ", Valor p: " + p_value.toFixed(2) + "</p><p>Interpretación (Proporciones): " + interpretation_prop + "</p><p><strong>Bootstrap</strong> - Media de las diferencias de proporciones: " + meanDiff.toFixed(2) + ", Intervalo de confianza: [" + lower.toFixed(2) + ", " + upper.toFixed(2) + "], Valor p: " + bootstrap_p_value.toFixed(2) + "</p><p>Interpretación (Bootstrap): " + interpretation_boot + "</p>";
 
